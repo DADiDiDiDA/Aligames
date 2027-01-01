@@ -1,7 +1,7 @@
 {
     "interface_version": 2,
     "name": "Aligames",
-    "version": "1.0.8",
+    "version": "1.1.1",
     "license": "MIT",
     "welcome": "欢迎使用《坎公骑冠剑》自动化脚本！首次使用请先阅读各任务说明，并确认账号已处于可自动登录状态；刷体力前请在选项中选好目标副本与具体关卡。",
     "description": "《坎公骑冠剑》自动化脚本：基于 MaaFramework，覆盖日常任务、副本刷体力与活动奖励",

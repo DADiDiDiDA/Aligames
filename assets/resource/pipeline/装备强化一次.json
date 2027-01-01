@@ -3,17 +3,17 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1796081020424,
+            "lastSyncTime": 1798771325193,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "D:\\Automate\\Git-Maawork\\Aligames\\assets\\resource\\pipeline\\装备强化一次.json",
             "savedViewport": {
-                "x": -1239,
-                "y": 418,
-                "zoom": 0.57
+                "x": 479,
+                "y": 203,
+                "zoom": 0.74
             },
             "filename": "装备强化一次",
-            "version": "v2.1.1"
+            "version": "v2.3.0"
         }
     },
     "$__mpe_external_返回主界面开始_装备强化一次": {
@@ -84,10 +84,10 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    368,
-                    140,
-                    133,
-                    492
+                    367,
+                    132,
+                    146,
+                    355
                 ],
                 "expected": [
                     "强化1次装备"
@@ -391,6 +391,33 @@
             "position": {
                 "x": 3226,
                 "y": -277
+            }
+        }
+    },
+    "确认强化开始_第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    518,
+                    555,
+                    239,
+                    79
+                ],
+                "template": [
+                    "强化按钮.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 3570,
+                "y": -416
             }
         }
     },
@@ -748,33 +775,6 @@
             "position": {
                 "x": 1641,
                 "y": 73
-            }
-        }
-    },
-    "确认强化开始_第二次": {
-        "max_hit": 25,
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    518,
-                    555,
-                    239,
-                    79
-                ],
-                "template": [
-                    "强化按钮.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "post_delay": 2000,
-        "$__mpe_code": {
-            "position": {
-                "x": 3570,
-                "y": -416
             }
         }
     }

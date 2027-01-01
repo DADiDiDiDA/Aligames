@@ -3,17 +3,17 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1793941708596,
+            "lastSyncTime": 1798769321712,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "D:\\Automate\\Git-Maawork\\Aligames\\assets\\resource\\pipeline\\刷体力.json",
             "savedViewport": {
-                "x": 1565,
-                "y": -3854,
+                "x": 1467,
+                "y": -4027,
                 "zoom": 0.74
             },
             "filename": "刷体力",
-            "version": "v2.1.1"
+            "version": "v2.3.0"
         }
     },
     "$__mpe_external_扫荡-开始_刷体力": {
@@ -51,7 +51,11 @@
                     "x": 2298,
                     "y": 2584
                 }
-            ]
+            ],
+            "used_by": {
+                "刷体力任务结束": 1,
+                "英雄传-无券": 0
+            }
         }
     },
     "准备开始扫荡": {
@@ -2242,6 +2246,9 @@
                     "空白"
                 ]
             }
+        },
+        "action": {
+            "type": "Click"
         },
         "$__mpe_code": {
             "position": {
